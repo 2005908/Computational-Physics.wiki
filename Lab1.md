@@ -1,7 +1,7 @@
 # Goal
 Review Important python concepts
 
-#Overview
+# Overview
 Freshen up on Python
 
 ## Functions
