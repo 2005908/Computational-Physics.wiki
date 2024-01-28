@@ -25,4 +25,5 @@ while i <= 10:
 
 ![image](https://github.com/2005908/Computational-Physics/assets/102485133/284c74fb-8e96-4dd6-b70a-885ae0303853)
 
+![image](https://github.com/2005908/Computational-Physics/assets/102485133/d3982fb1-c40a-41b6-a36d-b973d9584f8f)
 
