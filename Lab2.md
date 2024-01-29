@@ -3,19 +3,14 @@
 ## Setting up plots
 
 We can easily plot things using the information given in this session. The basic bones of any plot consist of the following:
-
+```python
 plt.figure()
-
 plt.plot(x,y,color="")
-
 plt.xlim()
-
 plt.ylim()
-
 plt.xlabel()
-
 plt.ylabel()
-
+```
 
 We can also do things like invert axis using: 
 
