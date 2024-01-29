@@ -13,17 +13,15 @@ plt.ylabel()
 ```
 
 We can also do things like invert axis using: 
-
+```python
 ax.invert_yaxis()
-
 or ax = plt.gca()
-
 ax.invert_xaxis().
-
+```
 Another useful command is: 
-
+```python
 c = np.polyfit(hertz,volts,1)
-
+```
 ## Reading in data
 
 We read in values from the internet or any database using the command:
