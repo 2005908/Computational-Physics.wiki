@@ -1,0 +1,8 @@
+# Euler method
+The Euler method is a method of solving differential equations which calculates the tangent line for many values of the differential equation and creates an array of points which accurately depicts the real unknown curve of the differential equation. When plotted the amount of error between the real curve and the Euler curve is usually low, and can be decreased by increasing the amount of steps.
+## More complicated forces
+More Complicated forces might not be able to be accurately graphed using the Euler method due to its nature of estimation. Perhaps modifying the Eulers method slightly to account for these complicated forces will prove it to be accurate regardless.
+## Accuracy
+The Accuracy of the result directly correlates to the amount of time steps. Not to say that the result will not be accurate with less time steps. The more time steps we include the more individual values the tangent line will be calculated for and the more defined our curve will be. 
+## timestep
+Depending on the scenario, make the timestep a value that seems uncalculatable by the human eye, but could be measured by an instrument. For example the time step of 0.1 second we used is a perfect sweet spot since to us, the values provided back when calculating still make reasonable sense to us, but could never be calculated without a tool.
