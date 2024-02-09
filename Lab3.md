@@ -12,4 +12,6 @@ The Euler method is a method of solving differential equations which calculates 
 
 ## Analytic Solution
 
+
 ## Effect Of Time Step
+Depending on the scenario, make the timestep a value that seems uncalculatable by the human eye, but could be measured by an instrument. For example the time step of 0.1 second we used is a perfect sweet spot since to us, the values provided back when calculating still make reasonable sense to us, but could never be calculated without a tool.
