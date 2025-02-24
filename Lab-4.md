@@ -12,14 +12,15 @@ If we can describe how the system changes with time, then we can determine how i
 This section explains how to calculate the acceleration of a projectile considering both gravity and air resistance. The following Python function computes the acceleration components in the x and y directions:
 
 ```python
-def acceleration(vx, vy):
-    g = 9.81  # Acceleration due to gravity (m/s^2)
-    drag_coefficient = 0.1  # Assumed drag coefficient
-    mass = 1.0  # Mass of the projectile (kg)
-    ax = -drag_coefficient * vx / mass  # Horizontal acceleration due to air resistance
-    ay = -g - drag_coefficient * vy / mass  # Vertical acceleration (gravity and air resistance)
-    return ax, ay
+def accely(v,vy,m,B2):
+  g= 9.8
+  f = -(B2/m)*v*vy +g
+  return -f
 
+def accelx(v,vx,m,b2):
+  f = -(b2/m)*v*vx
+  return -f
+print(accelx(v0,v0x,m,B2))
 
 ```
 
